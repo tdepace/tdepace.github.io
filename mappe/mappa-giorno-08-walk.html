@@ -112,10 +112,10 @@
   var map = L.map('map', { scrollWheelZoom: false, zoomControl: false });
   L.control.zoom({ position: 'topright' }).addTo(map);
 
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager_nolabels/{z}/{x}/{y}{r}.png', {
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager_nolabels/{z}/{x}/{y}{r}.png?key=cb1_5a0a_1_ce97d85c5ad5c7c5c082ddbe', {
     maxZoom: 20, subdomains: 'abcd', attribution: '&copy; OpenStreetMap, &copy; CARTO'
   }).addTo(map);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager_only_labels/{z}/{x}/{y}{r}.png', {
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager_only_labels/{z}/{x}/{y}{r}.png?key=cb1_5a0a_1_ce97d85c5ad5c7c5c082ddbe', {
     maxZoom: 20, subdomains: 'abcd', pane: 'markerPane', attribution: ''
   }).addTo(map);
 
