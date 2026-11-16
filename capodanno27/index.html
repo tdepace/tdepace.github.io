@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alsazia &amp; Borgogna · 31 Dicembre - 5 Gennaio · Diario di Viaggio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf7f1;--card:#fff;--ink:#2b2224;--mut:#7d6f70;--bx:#6d1f2f;--bx2:#8e3346;--gold:#b8914a;--rose:#f3e4e1;--line:#eadfd6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',system-ui,sans-serif;font-size:17px;line-height:1.7;color:var(--ink);background:var(--bg)}
+a{color:var(--bx2)}
+.container{max-width:860px;margin:0 auto;padding:28px 22px 120px}
+.cover{background:radial-gradient(600px 300px at 80% 0%,rgba(184,145,74,.35),transparent 70%),linear-gradient(160deg,#7a2437,#4a1220);color:#fbf1e6;border-radius:28px;padding:64px 36px 40px;text-align:center;margin-bottom:44px;box-shadow:0 20px 50px -20px rgba(74,18,32,.55)}
+.eyebrow{font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#e6c98f;margin-bottom:22px}
+h1.title{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(52px,10vw,104px);line-height:.95;letter-spacing:-.01em;margin-bottom:18px}
+h1.title em{font-style:italic;color:#e6c98f;font-weight:400}
+.subtitle{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:23px;max-width:560px;margin:0 auto 34px;color:#f1dfd0}
+.meta-strip{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.meta-item{background:rgba(255,255,255,.1);border:1px solid rgba(230,201,143,.35);border-radius:99px;padding:8px 18px}
+.meta-label{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#e6c98f}
+.meta-value{font-size:15px;font-weight:500}
+.open-points{background:var(--rose);border-radius:22px;padding:26px 30px;margin-bottom:44px}
+.open-points h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:28px;color:var(--bx);margin-bottom:6px}
+.open-points h3{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:16px 0 4px;font-weight:600}
+.open-points ul{list-style:none}
+.open-points li{padding:5px 0 5px 24px;position:relative}
+.open-points li::before{content:"♦";position:absolute;left:0;color:var(--bx2);font-size:11px;top:10px}
+.intro{text-align:center;margin:56px auto;max-width:640px}
+.intro h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:40px;line-height:1.05;color:var(--bx);margin-bottom:18px}
+.intro p{margin-bottom:12px;color:#4a3d3f}
+.transport-summary,.day-index,.tips-section{margin:56px 0}
+.transport-summary h2,.day-index h2,.tips-section h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:34px;color:var(--bx);text-align:center;margin-bottom:6px}
+.transport-summary h2::after,.day-index h2::after,.tips-section h2::after{content:"";display:block;width:56px;height:2px;background:var(--gold);margin:10px auto 22px}
+.tips-section h2 em{color:var(--gold)}
+.ts-item{display:flex;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-bottom:10px;box-shadow:0 6px 18px -14px rgba(74,18,32,.5)}
+.ts-icon{font-size:24px;width:44px;height:44px;display:grid;place-items:center;background:var(--rose);border-radius:50%;flex:0 0 44px}
+.ts-label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.ts-conf{font-size:13.5px;color:var(--mut);margin-top:4px}
+.day-index a{display:flex;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 20px;margin-bottom:8px;text-decoration:none;color:var(--ink);transition:.2s}
+.day-index a:hover{border-color:var(--bx2);transform:translateY(-2px)}
+.idx-num{font-family:'Cormorant Garamond',serif;font-size:34px;color:var(--bx2);min-width:44px}
+.idx-body{display:flex;flex-direction:column}
+.idx-date{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.day{margin:80px 0;scroll-margin-top:70px}
+.day-header{text-align:center;margin-bottom:12px}
+.day-number{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--bx);color:#f6e7cf;font-family:'Cormorant Garamond',serif;font-size:30px;margin-bottom:12px}
+.day-date{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.day-title{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(32px,6vw,50px);line-height:1.05;color:var(--bx)}
+.day-title em{color:var(--bx2)}
+.day-lede{text-align:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;color:#5a4a4d;max-width:600px;margin:12px auto 28px}
+.daymap{border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line);margin:24px 0;box-shadow:0 18px 40px -26px rgba(74,18,32,.6)}
+.daymap-title{padding:12px 20px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.daymap-canvas{display:block;width:100%;height:420px;border:0}
+.daymap-legend{display:flex;flex-wrap:wrap;gap:6px 16px;padding:12px 20px;font-size:14.5px}
+.daymap-leg{display:inline-flex;align-items:center;gap:8px}
+.daymap-leg-n{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--bx);color:#fff;font-size:12px}
+.content-block{margin:26px 0}
+.content-block h3{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:25px;color:var(--bx);margin-bottom:6px}
+.content-block p{margin-bottom:10px;color:#443739}
+.stops{list-style:none}
+.stops li{padding:8px 0 8px 24px;position:relative;border-bottom:1px solid var(--line)}
+.stops li:last-child{border-bottom:0}
+.stops li::before{content:"♦";position:absolute;left:0;color:var(--gold);font-size:11px;top:13px}
+.hotel-card{display:flex;flex-wrap:wrap;gap:16px;background:linear-gradient(135deg,#fff,var(--rose));border:1px solid var(--line);border-radius:20px;padding:20px 24px;margin:24px 0;box-shadow:0 10px 24px -18px rgba(74,18,32,.6)}
+.hotel-icon{font-size:26px;color:var(--bx2)}
+.hotel-body{flex:1;min-width:220px}
+.hotel-name{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:25px;color:var(--bx);line-height:1.1}
+.hotel-address{font-size:14px;color:var(--mut)}
+.hotel-conf{flex-basis:100%;border-top:1px solid var(--line);padding-top:10px;font-size:14.5px;color:#4a3d3f}
+.pro-tip,.todo-box,.info-box{border-radius:16px;padding:16px 22px;margin:22px 0;font-size:15.5px}
+.pro-tip{background:#fbf1dc;border:1px solid #ecd9a8}
+.todo-box{background:var(--rose);border:1px solid #e3c4c4}
+.pro-tip-label,.todo-label{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;margin-bottom:4px}
+.pro-tip-label{color:var(--gold)}
+.todo-label{color:var(--bx2)}
+.tips-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.tip-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.tip-card h4{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:21px;color:var(--bx);margin-bottom:4px}
+.tip-card p{font-size:15px;color:#4a3d3f}
+footer{text-align:center;margin-top:90px;color:var(--mut)}
+footer .mark{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:26px;color:var(--bx);margin-bottom:4px}
+footer .small{font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.sticky-nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 20px;background:rgba(251,247,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transform:translateY(-100%);transition:.3s}
+.sticky-nav.visible{transform:none}
+.sticky-title{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:18px;color:var(--bx)}
+.sticky-nav-links{display:flex;gap:4px;flex-wrap:wrap}
+.sticky-nav a{color:var(--bx2);text-decoration:none;font-size:14px;padding:4px 12px;border-radius:99px}
+.sticky-nav a:hover{background:var(--rose)}
+@media(max-width:700px){.cover{padding:48px 20px 30px}.daymap-canvas{height:340px}.sticky-title{display:none}}
+
+</style>
+</head>
+<body>
+  <nav class="sticky-nav" id="sticky-nav">
+    <span class="sticky-title">Alsazia &amp; Borgogna · Capodanno 2026</span>
+    <div class="sticky-nav-links">
+      <a href="#trasporti">Trasporti</a>
+      <a href="#alloggi">Alloggi</a>
+      <a href="#cene">Cene</a>
+      <a href="#indice">Giornate</a>
+    </div>
+  </nav>
+
+<div class="container">
+
+  <!-- COVER -->
+  <header class="cover">
+    <div class="eyebrow">Colmar · Beaune · Digione</div>
+    <h1 class="title">Alsazia<br><em>&amp; Borgogna</em></h1>
+    <p class="subtitle">Vicoli a graticcio e canali a Colmar, la Côte d'Or in pieno inverno e una sosta a Digione prima di tornare a casa.</p>
+    <div class="meta-strip">
+      <div class="meta-item"><div class="meta-label">Quando</div><div class="meta-value">31 Dic - 5 Gen</div></div>
+      <div class="meta-item"><div class="meta-label">Notti</div><div class="meta-value">5</div></div>
+      <div class="meta-item"><div class="meta-label">Auto</div><div class="meta-value">Milano A/R</div></div>
+      <div class="meta-item"><div class="meta-label">Tappe</div><div class="meta-value">3 città</div></div>
+    </div>
+  </header>
+
+  <!-- OPEN POINTS -->
+  <section class="open-points" id="open-points">
+    <h2>Open points · da prenotare</h2>
+
+    <h3>Cene &amp; pranzi</h3>
+    <ul>
+      <li><strong>Cena 31 dic</strong>, Colmar: il cocktail dell'hotel è in piedi, scegliere dove cenare prima o dopo</li>
+      <li><strong>Sera 1 gen</strong>: JY'S (due stelle Michelin, si prenota da sé) oppure spa privata 20:00 - 22:00</li>
+      <li><strong>Menu da Sève</strong>, sab 2 gen alle 12:30: scegliere tra € 80 e € 90</li>
+      <li><strong>Cene a Beaune</strong>, sab 2 e dom 3 gen: la domenica sera molti locali sono chiusi</li>
+      <li><strong>Cena a Digione</strong>, lun 4 gen</li>
+    </ul>
+
+    <h3>Esperienze &amp; logistica</h3>
+    <ul>
+      <li><strong>Slot spa</strong> all'Esquisse (un'ora su prenotazione)</li>
+      <li><strong>Maison du Comté</strong>: verificare l'orario del 2 gen (biglietti già acquistati)</li>
+      <li><strong>Hospices de Beaune</strong>: biglietto online per dom 3 gen</li>
+      <li><strong>Moutarderie Fallot</strong>: prenotare la visita</li>
+      <li><strong>Tour Philippe le Bon</strong> a Digione (prenotazione agli sportelli del turismo)</li>
+      <li><strong>Parcheggi</strong>: Esquisse € 35 a notte da prenotare; chiedere a Maison Cabotte e Oceania Le Jura</li>
+      <li><strong>Vignetta</strong> autostradale svizzera (una sola basta per andata e ritorno)</li>
+      <li><strong>Richiamare l'hotel</strong> a inizio dicembre per programma, orario e prezzo del cocktail di Capodanno</li>
+    </ul>
+  </section>
+
+  <!-- INTRO -->
+  <section class="intro">
+    <h2>L'idea<br>del viaggio</h2>
+    <div>
+      <p>Due notti a Colmar per il Capodanno: la città vecchia con i canali e le case a graticcio, la spa, una serata speciale per l'anniversario, e le prime gite sulla Route des Vins. Poi la strada verso la Borgogna passando dal Jura, con il pranzo da Sève e la visita alla Maison du Comté.</p>
+      <p>Due notti a Beaune per gli Hospices, le cantine e la mostarda. Il lunedì si risale lungo i villaggi dei Grand Cru fino a Digione, una notte e la civetta da seguire per le strade del centro, poi martedì mattina Les Halles e il rientro a Milano in serata. In auto, quindi con orari liberi.</p>
+    </div>
+  </section>
+
+  <section class="transport-summary" id="trasporti">
+    <h2>Trasporti</h2>
+
+    <div class="ts-item">
+      <div class="ts-icon">🚗</div>
+      <div class="ts-body">
+        <div class="ts-label">Auto · da Milano, gio 31 dic → mar 5 gen</div>
+        <div class="ts-detail"><strong>Milano → Colmar → Beaune → Digione → Milano</strong> · tutto in auto, orari liberi</div>
+        <div class="ts-conf">Stime: Milano-Colmar 5h30 - 6h30 · Colmar-Barretaine circa 3h · Poligny-Beaune circa 1h15 · Beaune-Digione circa 1h con soste · Digione-Milano 6h - 6h30. Le mappe di ogni giornata calcolano le distanze reali.</div>
+      </div>
+    </div>
+    <div class="ts-item">
+      <div class="ts-icon">🎫</div>
+      <div class="ts-body">
+        <div class="ts-label">Vignetta autostradale svizzera</div>
+        <div class="ts-detail">Da comprare prima del confine: una sola copre andata e ritorno, perché la vignetta 2026 vale fino al 31 gennaio 2027</div>
+        <div class="ts-conf">Da fare prima della partenza</div>
+      </div>
+    </div>
+    <div class="ts-item">
+      <div class="ts-icon">🅿️</div>
+      <div class="ts-body">
+        <div class="ts-label">Parcheggi</div>
+        <div class="ts-detail">Esquisse: garage sotterraneo € 35 a notte · Maison Cabotte e Oceania Le Jura: da chiedere</div>
+        <div class="ts-conf">Nelle conferme non è indicato se il parcheggio sia incluso o a pagamento</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="transport-summary" id="alloggi">
+    <h2>Alloggi notte per notte</h2>
+
+    <div class="ts-item">
+      <div class="ts-icon">🌙</div>
+      <div class="ts-body">
+        <div class="ts-label">Notti 31 dic e 1 gen · gio 31 dic → sab 2 gen</div>
+        <div class="ts-detail"><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=L%27Esquisse+Hotel+%26+Spa+2+Avenue+de+la+Marne+Colmar" target="_blank" style="color:var(--moss-deep); text-decoration:underline; text-decoration-style:dotted; text-underline-offset:3px;">L'Esquisse Hotel &amp; Spa</a></strong> · Superior Signature con balcone, colazione inclusa · € 1.220,40 da saldare in hotel · annullamento gratuito fino alle 18:00 del 30 dic</div>
+        <div class="ts-conf">Conf. QTSHFVWF · +33 3 67 68 20 00</div>
+      </div>
+    </div>
+    <div class="ts-item">
+      <div class="ts-icon">🌙</div>
+      <div class="ts-body">
+        <div class="ts-label">Notti 2 e 3 gen · sab 2 → lun 4 gen</div>
+        <div class="ts-detail"><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Maison+Cabotte+4+Avenue+de+la+Sabliere+Beaune" target="_blank" style="color:var(--moss-deep); text-decoration:underline; text-decoration-style:dotted; text-underline-offset:3px;">Maison Cabotte</a></strong> · doppia con doccia e vasca · € 161,38 · annullamento gratuito fino al 29 dic alle 23:59</div>
+        <div class="ts-conf">Conf. 5395201349 · +33 3 80 22 63 27</div>
+      </div>
+    </div>
+    <div class="ts-item">
+      <div class="ts-icon">🌙</div>
+      <div class="ts-body">
+        <div class="ts-label">Notte 4 gen · lun 4 → mar 5 gen</div>
+        <div class="ts-detail"><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Oceania+Le+Jura+14+Avenue+Foch+Dijon" target="_blank" style="color:var(--moss-deep); text-decoration:underline; text-decoration-style:dotted; text-underline-offset:3px;">Oceania Le Jura</a></strong> · Comfort · € 111,29 · annullamento gratuito fino al 2 gen alle 23:59</div>
+        <div class="ts-conf">Conf. 6148918518 · +33 3 80 41 61 12</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="transport-summary" id="cene">
+    <h2>Cene &amp; ristoranti</h2>
+
+    <div class="ts-item">
+      <div class="ts-icon">🥂</div>
+      <div class="ts-body">
+        <div class="ts-label">Gio 31 dic · Colmar</div>
+        <div class="ts-detail"><strong>Cocktail dînatoire all'Esquisse</strong> · in piedi, DJ e champagne, dress code casual chic · programma e prezzo da definire</div>
+        <div class="ts-conf">Da confermare con l'hotel</div>
+      </div>
+    </div>
+    <div class="ts-item">
+      <div class="ts-icon">🍷</div>
+      <div class="ts-body">
+        <div class="ts-label">Ven 1 gen · Colmar</div>
+        <div class="ts-detail"><strong>JY'S</strong> (due stelle Michelin, nell'hotel) oppure spa privata 20:00 - 22:00</div>
+        <div class="ts-conf">Prenotazione JY'S: +33 (0)3 89 21 53 60 · da fare</div>
+      </div>
+    </div>
+    <div class="ts-item">
+      <div class="ts-icon">🍴</div>
+      <div class="ts-body">
+        <div class="ts-label">Sab 2 gen · Barretaine</div>
+        <div class="ts-detail"><strong>Sève, Maison Zugno</strong> · pranzo alle 12:30, menu unico a € 80 o € 90</div>
+        <div class="ts-conf">Prenotazione confermata · annullabile fino alle 12:30 del 1° gen · +33 3 84 53 10 31</div>
+      </div>
+    </div>
+    <div class="ts-item">
+      <div class="ts-icon">🍽</div>
+      <div class="ts-body">
+        <div class="ts-label">Sab 2 sera e dom 3 gen · Beaune</div>
+        <div class="ts-detail"><strong>Da scegliere</strong> · la domenica sera molti locali sono chiusi</div>
+        <div class="ts-conf">Da prenotare</div>
+      </div>
+    </div>
+    <div class="ts-item">
+      <div class="ts-icon">🍽</div>
+      <div class="ts-body">
+        <div class="ts-label">Lun 4 gen · Digione</div>
+        <div class="ts-detail"><strong>Da scegliere</strong> · pranzo a Nuits-Saint-Georges (Café du Centre, idea)</div>
+        <div class="ts-conf">Da prenotare</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="day-index" id="indice">
+    <h2>Indice delle giornate</h2>
+    <a href="#g1"><span class="idx-num">01</span><span class="idx-body"><span class="idx-date">Gio 31 Dic</span><span class="idx-title">Milano → Colmar, Petite Venise e cocktail di Capodanno</span></span></a>
+    <a href="#g2"><span class="idx-num">02</span><span class="idx-body"><span class="idx-date">Ven 1 Gen</span><span class="idx-title">Spa, Eguisheim, Riquewihr e la serata dell'anniversario</span></span></a>
+    <a href="#g3"><span class="idx-num">03</span><span class="idx-body"><span class="idx-date">Sab 2 Gen</span><span class="idx-title">Sève, Maison du Comté e la strada per Beaune</span></span></a>
+    <a href="#g4"><span class="idx-num">04</span><span class="idx-body"><span class="idx-date">Dom 3 Gen</span><span class="idx-title">Hospices, cantine e mostarda</span></span></a>
+    <a href="#g5"><span class="idx-num">05</span><span class="idx-body"><span class="idx-date">Lun 4 Gen</span><span class="idx-title">Route des Grands Crus e la civetta di Digione</span></span></a>
+    <a href="#g6"><span class="idx-num">06</span><span class="idx-body"><span class="idx-date">Mar 5 Gen</span><span class="idx-title">Les Halles e il rientro a Milano</span></span></a>
+  </section>
+
+  <!-- GIORNO 1 -->
+  <section class="day" id="g1">
+    <div class="day-header">
+      <div class="day-number">01</div>
+      <div class="day-info">
+        <div class="day-date">Giovedì 31 Dicembre · Milano → Colmar</div>
+        <div class="day-title">Arrivo e <em>cocktail di Capodanno</em></div>
+      </div>
+    </div>
+    <p class="day-lede">Una giornata di strada e una serata corta, con la luce che cala presto: arrivo nel primo pomeriggio, giro a piedi nel centro storico e cocktail in hotel per chiudere l'anno.</p>
+<div class="daymap"><div class="daymap-title">Mappa della giornata · Colmar a piedi</div><iframe src="https://tdepace.github.io/capodanno27/mappe/mappa-giorno-01.html" class="daymap-canvas" loading="lazy" allowfullscreen></iframe><div class="daymap-legend"><span class="daymap-leg"><span class="daymap-leg-n">1</span>L'Esquisse</span><span class="daymap-leg"><span class="daymap-leg-n">2</span>Petite Venise</span><span class="daymap-leg"><span class="daymap-leg-n">3</span>Koïfhus</span><span class="daymap-leg"><span class="daymap-leg-n">4</span>Collégiale Saint-Martin</span><span class="daymap-leg"><span class="daymap-leg-n">5</span>Maison des Têtes</span></div></div>
+
+    <div class="content-block">
+      <h3>Mattina · In auto da Milano</h3>
+      <p>Da Milano a Colmar sono circa 5h30 - 6h30 passando per la Svizzera (stima, da confermare con Maps). Partendo verso le 09:00 si arriva comodi per il check-in delle 16:00, con una sosta pranzo lungo la strada. Essendo in auto, l'orario è libero: se preferite partire prima e guadagnare un pomeriggio in più a Colmar, lo si può fare.</p>
+      <p>Per la Svizzera serve la <strong>vignetta autostradale</strong>, da comprare prima del confine. Il 31 dicembre il traffico verso nord può essere intenso: meglio non partire tardi.</p>
+    </div>
+
+    <div class="hotel-card">
+      <div class="hotel-icon">⌂</div>
+      <div class="hotel-body">
+        <div class="hotel-name">L'Esquisse Hotel &amp; Spa · MGallery</div>
+        <div class="hotel-address">2 Avenue de la Marne, 68000 Colmar · notti 31 dic e 1 gen</div>
+      </div>
+      <div class="hotel-conf">Conf. QTSHFVWF · tel +33 3 67 68 20 00<br>Superior Signature con balcone, letto king, 25 m² · colazione inclusa · check-in dalle 16:00 · check-out entro le 12:00 del 2 gen<br>Il parcheggio sotterraneo dell'hotel costa € 35 a notte: meglio prenotarlo in anticipo</div>
+    </div>
+
+    <div class="content-block">
+      <h3>Pomeriggio · Vieux Colmar al calar della luce</h3>
+      <p>L'hotel è a pochi minuti a piedi dalla città vecchia, quindi si lascia l'auto in garage e si cammina. Il giro più naturale parte da Petite Venise, con le case a graticcio che si specchiano nella Lauch e il quai de la Poissonnerie, e prosegue verso il <strong>Koïfhus</strong> (l'antica dogana), la <strong>Collégiale Saint-Martin</strong> (aperta fino alle 18:45) e la <strong>Maison des Têtes</strong>, con la facciata coperta di volti scolpiti.</p>
+      <p>I sei mercatini di Natale hanno chiuso il 29 dicembre. Restano il Marché gourmand e la grande ruota, aperti fino al 3 gennaio ma, secondo le previsioni pubblicate, il 31 chiudono alle 17:00. Il museo Unterlinden chiude alle 16:00 il 31, quindi non rientra in programma.</p>
+    </div>
+
+    <div class="pro-tip">
+      <span class="pro-tip-label">Idea cena · Maison des Têtes</span>
+      Il ristorante Girardin, dentro l'hotel La Maison des Têtes (19 rue des Têtes), ha una stella Michelin secondo le recensioni. Non so se sia aperto o disponibile il 31: va chiesto. Il concierge dell'Esquisse può prenotare un ristorante per voi, basta indicare cucina e orario.<br><em>19 Rue des Têtes, 68000 Colmar</em>
+    </div>
+
+    <div class="content-block">
+      <h3>Sera · Cocktail di Capodanno in hotel</h3>
+      <p>L'hotel ha confermato un <strong>cocktail dînatoire</strong> in piedi, senza tavoli. Se si ripete il formato dell'anno scorso, ci sono un DJ, assaggi dolci e salati e un calice di champagne a testa. Dress code <em>casual chic</em>, nessun tema. Programma, menu, orario e prezzo non sono ancora definiti: l'hotel ha annotato di ricontattarci appena pronti.</p>
+    </div>
+
+    <div class="todo-box">
+      <span class="todo-label">Da decidere · cena del 31</span>
+      Con un cocktail in piedi conviene cenare prima o dopo. Richiamare l'hotel a inizio dicembre per orario e prezzo del cocktail, e scegliere il ristorante.
+    </div>
+  </section>
+
+  <!-- GIORNO 2 -->
+  <section class="day" id="g2">
+    <div class="day-header">
+      <div class="day-number">02</div>
+      <div class="day-info">
+        <div class="day-date">Venerdì 1 Gennaio · Colmar e dintorni</div>
+        <div class="day-title">Anniversario <em>con calma</em></div>
+      </div>
+    </div>
+    <p class="day-lede">È festa in tutta la Francia e il museo è chiuso: la giornata è fatta di spa, due borghi sulla Route des Vins e una serata scelta con cura.</p>
+<div class="daymap"><div class="daymap-title">Mappa della giornata · Eguisheim e Riquewihr</div><iframe src="https://tdepace.github.io/capodanno27/mappe/mappa-giorno-02.html" class="daymap-canvas" loading="lazy" allowfullscreen></iframe><div class="daymap-legend"><span class="daymap-leg"><span class="daymap-leg-n">1</span>L'Esquisse</span><span class="daymap-leg"><span class="daymap-leg-n">2</span>Eguisheim</span><span class="daymap-leg"><span class="daymap-leg-n">3</span>Riquewihr</span><span class="daymap-leg"><span class="daymap-leg-n">4</span>L'Esquisse (rientro)</span></div></div>
+
+    <div class="content-block">
+      <h3>Mattina · Spa e colazione senza fretta</h3>
+      <p>È il primo dell'anno e il primo giorno di calendario dell'anniversario. L'area benessere dell'Esquisse è aperta ogni giorno dalle 08:00 alle 20:00, con slot da un'ora su prenotazione. Dalle 08:00 alle 10:00 è riservata ai bambini sotto i 12 anni, quindi conviene puntare dopo le 10:00.</p>
+    </div>
+
+    <div class="content-block">
+      <h3>Tarda mattina · Eguisheim</h3>
+      <p>A pochi chilometri da Colmar, in auto in un quarto d'ora. Il villaggio si sviluppa in cerchi concentrici intorno all'antico castello dei conti e ha un'ottima reputazione sulle guide locali. Il primo gennaio è festivo, quindi negozi e cantine saranno probabilmente chiusi: vale come passeggiata tra le case colorate, non come giro di degustazioni.</p>
+    </div>
+
+    <div class="content-block">
+      <h3>Pomeriggio · Riquewihr</h3>
+      <p>Circa 20 minuti d'auto da Colmar, un borgo fortificato a metà tra le vigne e i vigneti dei Grand Cru. Le recensioni consigliano almeno 1-2 ore per camminare tra le sue viuzze medievali. Se il tempo è brutto o la giornata è corta, basta uno dei due borghi.</p>
+    </div>
+
+    <div class="content-block">
+      <h3>Il museo Unterlinden è chiuso</h3>
+      <p>L'Unterlinden chiude il primo gennaio e ogni martedì, e sabato mattina si parte presto per il Jura. Il Retable d'Issenheim resta fuori dal programma. Il 1° è libero per la spa e per il balcone.</p>
+    </div>
+
+    <div class="content-block">
+      <h3>Sera · La serata dell'anniversario</h3>
+      <p>Due strade, che si sovrappongono in orario:</p>
+      <ul class="stops">
+        <li><strong>JY'S</strong>, il ristorante due stelle Michelin dentro l'hotel. Si prenota solo dal sito del ristorante (<a href="https://www.jean-yves-schillinger.com/en" target="_blank" style="color:var(--rust);">jean-yves-schillinger.com</a>) o al +33 (0)3 89 21 53 60, con una carta a garanzia: la penale si applica in caso di cancellazione o no-show. L'hotel non può prenotare per voi.</li>
+        <li><strong>Memorable Moment</strong>, la spa privatizzata dalle 20:00 alle 22:00 con una bottiglia di champagne e assaggi dolci e salati. Il link per prenotare è nella mail dell'hotel del 10 novembre. Il room service è attivo dalle 12 alle 14 e dalle 19 alle 21.</li>
+      </ul>
+    </div>
+
+    <div class="todo-box">
+      <span class="todo-label">Da prenotare</span>
+      JY'S o spa privata per il 1° gennaio. I posti sono limitati e, senza prenotazione, JY'S non garantisce il tavolo.
+    </div>
+  </section>
+
+  <!-- GIORNO 3 -->
+  <section class="day" id="g3">
+    <div class="day-header">
+      <div class="day-number">03</div>
+      <div class="day-info">
+        <div class="day-date">Sabato 2 Gennaio · Colmar → Beaune</div>
+        <div class="day-title">Il Jura <em>a tavola</em></div>
+      </div>
+    </div>
+    <p class="day-lede">Si lascia l'Alsazia presto e si fa tappa nel Jura: un pranzo da Sève, il formaggio Comté e poi giù fino a Beaune.</p>
+<div class="daymap"><div class="daymap-title">Mappa della giornata · Da Colmar a Beaune via il Jura</div><iframe src="https://tdepace.github.io/capodanno27/mappe/mappa-giorno-03.html" class="daymap-canvas" loading="lazy" allowfullscreen></iframe><div class="daymap-legend"><span class="daymap-leg"><span class="daymap-leg-n">1</span>L'Esquisse</span><span class="daymap-leg"><span class="daymap-leg-n">2</span>Sève, Maison Zugno</span><span class="daymap-leg"><span class="daymap-leg-n">3</span>La Maison du Comté</span><span class="daymap-leg"><span class="daymap-leg-n">4</span>Maison Cabotte</span></div></div>
+
+    <div class="content-block">
+      <h3>Mattina · Colazione e partenza</h3>
+      <p>Colazione in hotel e poi in auto verso il Jura entro le 09:00: il tavolo da Sève è alle 12:30. Colmar-Barretaine richiede circa 3 ore (stima, da verificare con Maps), quindi una sosta breve ci sta ma non di più. Il check-out dell'Esquisse è entro le 12:00, quindi si parte con la camera già liberata.</p>
+      <p>Il museo Unterlinden con il Retable d'Issenheim non rientra in programma: apre alle 09:00 e farebbe saltare il pranzo.</p>
+    </div>
+
+    <div class="hotel-card">
+      <div class="hotel-icon">⌂</div>
+      <div class="hotel-body">
+        <div class="hotel-name">Sève · Maison Zugno</div>
+        <div class="hotel-address">Les Monts de Vaux, N5, 39800 Barretaine · sab 2 gen alle 12:30 · 2 persone</div>
+      </div>
+      <div class="hotel-conf">Prenotazione confermata il 15 novembre · tel +33 3 84 53 10 31<br>Menu unico « Sous l'Écorce » € 80 oppure « Affiné » € 90 (la scelta non è indicata nella conferma)<br>Annullamento gratuito fino a 24 ore prima, quindi entro le 12:30 del 1° gennaio</div>
+    </div>
+
+    <div class="content-block">
+      <h3>Pranzo · Sève</h3>
+      <p>Cucina del Chef Nicolas Zugno, a base di prodotti vegetali, fermentazioni e raccolte del territorio, in un solo menu degustazione. Mettete in conto circa due ore e mezza. Il posto è a pochi minuti da Poligny, quindi niente strada in più.</p>
+    </div>
+
+    <div class="hotel-card">
+      <div class="hotel-icon">⌂</div>
+      <div class="hotel-body">
+        <div class="hotel-name">La Maison du Comté</div>
+        <div class="hotel-address">10 route de Lons, 39800 Poligny · sab 2 gen alle 15:30 · 2 adulti</div>
+      </div>
+      <div class="hotel-conf">Visita libera, € 18,80 già pagati (ordine OS-9724098) · tel 03 84 37 78 40<br>Il biglietto elettronico in PDF è nella mail del 15 novembre</div>
+    </div>
+
+    <div class="content-block">
+      <h3>Pomeriggio · Il Comté a Poligny</h3>
+      <p>Percorso interattivo sulla storia e sulla produzione del formaggio, con degustazione finale secondo le recensioni. L'orario ordinario è 10:00 - 18:00 secondo Google, da riverificare per il 2 gennaio. Contate circa un'ora, quindi si esce verso le 16:45.</p>
+    </div>
+
+    <div class="hotel-card">
+      <div class="hotel-icon">⌂</div>
+      <div class="hotel-body">
+        <div class="hotel-name">Maison Cabotte · Hôtel d'hôtes</div>
+        <div class="hotel-address">4 Avenue de la Sablière, 21200 Beaune · notti 2 e 3 gen</div>
+      </div>
+      <div class="hotel-conf">Conf. 5395201349 · tel +33 3 80 22 63 27<br>Camera doppia con doccia e vasca · check-in 16:00 - 22:00 · check-out 07:00 - 11:00 del 4 gen · colazione € 14 a persona<br>Hotel alla periferia di Beaune, vicino all'uscita dell'autostrada. Meglio confermare il parcheggio con la struttura</div>
+    </div>
+
+    <div class="content-block">
+      <h3>Sera · Arrivo a Beaune</h3>
+      <p>Poligny-Beaune richiede circa 1h15 d'auto (stima), quindi si arriva verso le 18:15, dentro la finestra del check-in. Dopo un pranzo lungo e il formaggio, una cena leggera o un giro breve in centro bastano: la città vecchia è piccola.</p>
+    </div>
+
+    <div class="todo-box">
+      <span class="todo-label">Da fare</span>
+      Scegliere il menu da Sève (€ 80 o € 90) e dirlo al ristorante. Verificare l'orario del Comté per il 2 gennaio. Cena a Beaune da decidere.
+    </div>
+  </section>
+
+  <!-- GIORNO 4 -->
+  <section class="day" id="g4">
+    <div class="day-header">
+      <div class="day-number">04</div>
+      <div class="day-info">
+        <div class="day-date">Domenica 3 Gennaio · Beaune</div>
+        <div class="day-title">Hospices, cantine <em>e mostarda</em></div>
+      </div>
+    </div>
+    <p class="day-lede">Una giornata intera a piedi dentro Beaune, tra tetti smaltati, gallerie sotterranee e un tour tra i barattoli di senape.</p>
+<div class="daymap"><div class="daymap-title">Mappa della giornata · Beaune a piedi</div><iframe src="https://tdepace.github.io/capodanno27/mappe/mappa-giorno-04.html" class="daymap-canvas" loading="lazy" allowfullscreen></iframe><div class="daymap-legend"><span class="daymap-leg"><span class="daymap-leg-n">1</span>Hôtel-Dieu, Hospices de Beaune</span><span class="daymap-leg"><span class="daymap-leg-n">2</span>Caves Patriarche</span><span class="daymap-leg"><span class="daymap-leg-n">3</span>Moutarderie Fallot</span></div></div>
+
+    <div class="content-block">
+      <h3>Mattina · Hôtel-Dieu, gli Hospices de Beaune</h3>
+      <p>Fondato nel 1443 da Nicolas Rolin e Guigone de Salins come «palazzo per i poveri», con i celebri tetti a tegole smaltate e il polittico del <strong>Giudizio Universale</strong> di Rogier van der Weyden. Aperto ogni giorno dell'anno. In inverno gli orari ufficiali sono 09:00 - 12:30 e 14:00 - 18:30 (Google indica 09:00 - 19:30: verificare). I biglietti si comprano online su <a href="https://www.hospices-de-beaune.com" target="_blank" style="color:var(--rust);">hospices-de-beaune.com</a>.</p>
+    </div>
+
+    <div class="content-block">
+      <h3>Pranzo</h3>
+      <p>La domenica molti locali sono chiusi o servono a pranzo fisso, quindi meglio un tavolo prenotato. Da cercare tra place Carnot e place Monge.</p>
+    </div>
+
+    <div class="content-block">
+      <h3>Pomeriggio · Cantine e mostarda</h3>
+      <ul class="stops">
+        <li><strong>Caves Patriarche</strong> (5-7 rue du Collège). Le più grandi cantine di Borgogna, nell'ex convento delle Visitandine, con chilometri di gallerie. La visita è libera con audioguida e dura circa un'ora; la degustazione è di sei vini. Aperto ogni giorno 09:30 - 12:00 e 14:00 - 18:00 secondo Google.</li>
+        <li><strong>Moutarderie Fallot</strong> (31 rue du Faubourg Bretonnière). L'ultima senapiera artigianale indipendente di Borgogna. Le recensioni consigliano di prenotare la visita in anticipo e raccontano un tour di circa 40 minuti con degustazione e due mini vasetti in omaggio. Aperto ogni giorno 09:30 - 18:00 secondo Google, da riconfermare per l'inverno.</li>
+      </ul>
+    </div>
+
+    <div class="pro-tip">
+      <span class="pro-tip-label">Sapere prima</span>
+      L'ufficio del turismo di Beaune è chiuso la domenica e il 1° gennaio, e una delle sedi è chiusa dal 20 dicembre al 4 gennaio. Meglio avere biglietti e prenotazioni già fatti.
+    </div>
+
+    <div class="content-block">
+      <h3>Sera · Cena borgognona</h3>
+      <p>Boeuf bourguignon, œufs en meurette, un Pinot Noir della Côte de Beaune. Da prenotare, perché la domenica sera molti ristoranti sono chiusi. Una persona beve e l'altra guida: il limite in Francia è 0,5 g/l, come in Italia.</p>
+    </div>
+  </section>
+
+  <!-- GIORNO 5 -->
+  <section class="day" id="g5">
+    <div class="day-header">
+      <div class="day-number">05</div>
+      <div class="day-info">
+        <div class="day-date">Lunedì 4 Gennaio · Beaune → Digione</div>
+        <div class="day-title">Grands Crus <em>e la civetta</em></div>
+      </div>
+    </div>
+    <p class="day-lede">La strada dei vini più celebri porta a Digione in meno di un'ora di guida pura, ma con le soste prende mezza giornata.</p>
+<div class="daymap"><div class="daymap-title">Mappa della giornata · Route des Grands Crus</div><iframe src="https://tdepace.github.io/capodanno27/mappe/mappa-giorno-05.html" class="daymap-canvas" loading="lazy" allowfullscreen></iframe><div class="daymap-legend"><span class="daymap-leg"><span class="daymap-leg-n">1</span>Beaune</span><span class="daymap-leg"><span class="daymap-leg-n">2</span>Nuits-Saint-Georges</span><span class="daymap-leg"><span class="daymap-leg-n">3</span>Vosne-Romanée</span><span class="daymap-leg"><span class="daymap-leg-n">4</span>Gevrey-Chambertin</span><span class="daymap-leg"><span class="daymap-leg-n">5</span>Oceania Le Jura</span></div></div>
+
+    <div class="content-block">
+      <h3>Mattina · Check-out e partenza</h3>
+      <p>La finestra di uscita è 07:00 - 11:00: nessuna fretta. Partendo verso le 10:30 si ha tutto il tempo per la strada dei vini.</p>
+    </div>
+
+    <div class="content-block">
+      <h3>Tarda mattina · Route des Grands Crus</h3>
+      <p>Da Beaune a Digione sono circa 45 km a nord, attraverso i villaggi che danno il nome ai vini più celebri della Borgogna. In gennaio e di lunedì molte cantine potrebbero essere chiuse: i filari spogli si vedono bene anche solo dall'auto.</p>
+      <ul class="stops">
+        <li><strong>Nuits-Saint-Georges</strong>: ottima sosta pranzo. Il Café du Centre (22 place de la République) ha un menu del giorno intorno ai € 19 secondo le recensioni ed è aperto tutta la settimana.</li>
+        <li><strong>Vosne-Romanée</strong>: il villaggio del Domaine de la Romanée-Conti (1 place de l'Église, chiuso nel weekend). Si guardano da fuori i vigneti più famosi al mondo.</li>
+        <li><strong>Gevrey-Chambertin</strong>: nove Grand Cru su 33 in Borgogna. L'ufficio del turismo (1 rue Gaston Roupnel) è chiuso il lunedì, ma il paese e il castello medievale si vedono lo stesso.</li>
+      </ul>
+    </div>
+
+    <div class="hotel-card">
+      <div class="hotel-icon">⌂</div>
+      <div class="hotel-body">
+        <div class="hotel-name">Oceania Le Jura</div>
+        <div class="hotel-address">14 Avenue Maréchal Foch, 21000 Digione · notte del 4 gen</div>
+      </div>
+      <div class="hotel-conf">Conf. 6148918518 · tel +33 3 80 41 61 12<br>Camera Comfort · check-in dalle 15:00 · check-out entro le 12:00 del 5 gen · colazione € 22 a persona<br>Secondo le recensioni è a 3 minuti a piedi dalla stazione, con garage (stretto) e posto con colonnina elettrica; ci sono anche piscina e jacuzzi. Da confermare con la struttura</div>
+    </div>
+
+    <div class="daymap"><div class="daymap-title">Mappa della giornata · Digione a piedi</div><iframe src="https://tdepace.github.io/capodanno27/mappe/mappa-giorno-05-walk.html" class="daymap-canvas" loading="lazy" allowfullscreen></iframe><div class="daymap-legend"><span class="daymap-leg"><span class="daymap-leg-n">1</span>Oceania Le Jura</span><span class="daymap-leg"><span class="daymap-leg-n">2</span>Palais des Ducs e Tour Philippe le Bon</span><span class="daymap-leg"><span class="daymap-leg-n">3</span>Notre-Dame</span><span class="daymap-leg"><span class="daymap-leg-n">4</span>Les Halles</span></div></div>
+
+    <div class="content-block">
+      <h3>Pomeriggio · Centro storico di Digione</h3>
+      <ul class="stops">
+        <li><strong>Parcours de la Chouette</strong>: ventidue tappe nel centro storico, seguendo le targhette di bronzo con la civetta sul marciapiede. Sono 3,7 km, circa un'ora. Il percorso è sempre accessibile; l'opuscolo con la mappa costa € 3,50 all'ufficio del turismo.</li>
+        <li><strong>Notre-Dame</strong>: la civetta di pietra è sul muro esterno, in rue de la Chouette. Aperta dalle 08:00 alle 18:00.</li>
+        <li><strong>Palais des Ducs</strong> e place de la Libération. Il Musée des Beaux-Arts, nel palazzo, il lunedì è aperto 09:00 - 18:00 (il martedì è chiuso): arrivando verso le 14:30 c'è il tempo per una visita.</li>
+        <li><strong>Tour Philippe le Bon</strong> (46 m, 316 gradini): si sale solo con una visita guidata da circa € 6, da prenotare agli sportelli dell'ufficio del turismo.</li>
+      </ul>
+    </div>
+
+    <div class="content-block">
+      <h3>Sera · Cena a Digione</h3>
+      <p>Da scegliere. Le Halles sono chiuse il lunedì, quindi non c'è da contare sul mercato.</p>
+    </div>
+
+    <div class="todo-box">
+      <span class="todo-label">Da prenotare</span>
+      Cena a Digione per lunedì 4 gennaio; eventuale visita alla Tour Philippe le Bon; chiedere a Oceania Le Jura come funziona il parcheggio nel garage.
+    </div>
+  </section>
+
+  <!-- GIORNO 6 -->
+  <section class="day" id="g6">
+    <div class="day-header">
+      <div class="day-number">06</div>
+      <div class="day-info">
+        <div class="day-date">Martedì 5 Gennaio · Digione → Milano</div>
+        <div class="day-title">Mercato <em>e rientro</em></div>
+      </div>
+    </div>
+    <p class="day-lede">Si lascia Digione dopo il mercato, in tempo per essere a Milano in serata.</p>
+<div class="daymap"><div class="daymap-title">Mappa della giornata · Les Halles e il centro</div><iframe src="https://tdepace.github.io/capodanno27/mappe/mappa-giorno-06.html" class="daymap-canvas" loading="lazy" allowfullscreen></iframe><div class="daymap-legend"><span class="daymap-leg"><span class="daymap-leg-n">1</span>Oceania Le Jura</span><span class="daymap-leg"><span class="daymap-leg-n">2</span>Les Halles</span><span class="daymap-leg"><span class="daymap-leg-n">3</span>Place de la Libération</span></div></div>
+
+    <div class="content-block">
+      <h3>Mattina · Les Halles</h3>
+      <p>Il mercato coperto è aperto martedì, giovedì, venerdì e sabato mattina, quindi il 5 gennaio c'è: secondo Google chiude alle 13:00. Il posto giusto per colazione o pranzo al volo con jambon persillé o lumache, e per fare scorta di mostarda e pain d'épices. Il Musée des Beaux-Arts, invece, il martedì è chiuso.</p>
+    </div>
+
+    <div class="content-block">
+      <h3>Mezzogiorno · Check-out</h3>
+      <p>La camera va liberata entro le 12:00. Se prima di ripartire volete ancora girare per il centro a piedi, in reception potete lasciare i bagagli.</p>
+    </div>
+
+    <div class="content-block">
+      <h3>Pomeriggio · Rientro a Milano</h3>
+      <p>Circa 6h - 6h30 d'auto via Svizzera (stima). Essendo liberi nell'orario, partendo alle 14:30 si arriva a Milano verso le 21:00, con una sosta cena in autostrada. La vignetta svizzera comprata all'andata vale anche per il ritorno.</p>
+    </div>
+  </section>
+
+  <section class="tips-section" id="info-utili">
+    <h2>Note <em>pratiche</em></h2>
+    <div class="tips-grid">
+      <div class="tip-card">
+        <h4>Orari festivi</h4>
+        <p>Il 1° gennaio è festivo in tutta la Francia: l'Unterlinden è chiuso, molti negozi e cantine pure. Ogni orario in questa pagina è stato letto il 16 novembre e va riverificato a metà dicembre.</p>
+      </div>
+      <div class="tip-card">
+        <h4>Guida in inverno</h4>
+        <p>Tra Alsazia e Borgogna a gennaio possono esserci nebbia e ghiaccio, soprattutto di mattina. Meglio avere pneumatici adatti e controllare le condizioni dei valichi svizzeri prima di partire.</p>
+      </div>
+      <div class="tip-card">
+        <h4>Freddo</h4>
+        <p>Le giornate sono corte e fredde. Cappotto vero, guanti e scarpe con buona suola: a Colmar e a Beaune si cammina molto, e i selciati bagnati scivolano.</p>
+      </div>
+      <div class="tip-card">
+        <h4>Connessione</h4>
+        <p>Il 4G è stabile in città e lungo le autostrade. Scaricate Google Maps offline per la strada dei Grands Crus e per il passaggio in Svizzera, dove il roaming costa.</p>
+      </div>
+      <div class="tip-card">
+        <h4>Vino e guida</h4>
+        <p>Il limite di alcol in Francia è 0,5 g/l, come in Italia. Nei giorni di cantine e degustazioni, uno dei due guida: la Côte d'Or si fa anche solo con gli occhi.</p>
+      </div>
+      <div class="tip-card">
+        <h4>Parcheggio in centro</h4>
+        <p>Colmar, Beaune e Digione hanno centri storici pedonali o a traffico limitato: si lascia l'auto in parcheggio e si cammina. Da Maison Cabotte serve comunque l'auto per arrivare in città.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="mark">· buon viaggio ·</div>
+    <div class="small">Itinerario · 31 Dicembre / 5 Gennaio · Versione 1.0</div>
+  </footer>
+
+</div>
+
+<script>
+(function() {
+  var nav = document.getElementById('sticky-nav');
+  var openPts = document.getElementById('open-points');
+  if (!nav || !openPts) return;
+  var threshold = openPts.offsetTop - 60;
+  var last = 0;
+  window.addEventListener('scroll', function() {
+    var y = window.scrollY || window.pageYOffset;
+    if (y > threshold) {
+      nav.classList.add('visible');
+    } else {
+      nav.classList.remove('visible');
+    }
+    last = y;
+  }, { passive: true });
+})();
+</script>
+</body>
+</html>
